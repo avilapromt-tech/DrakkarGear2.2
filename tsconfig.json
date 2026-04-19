@@ -1,0 +1,32 @@
+{
+  "extends": "./tsconfig.base.json",
+  "compileOnSave": false,
+  "compilerOptions": {
+    "baseUrl": ".",
+    "paths": {
+      "@workspace/db": ["./lib/db/src"],
+      "@workspace/db/*": ["./lib/db/src/*"],
+      "@workspace/api-zod": ["./lib/api-zod/src"],
+      "@workspace/api-zod/*": ["./lib/api-zod/src/*"],
+      "@workspace/api-client-react": ["./lib/api-client-react/src"],
+      "@workspace/api-client-react/*": ["./lib/api-client-react/src/*"]
+    },
+    "composite": false,
+    "skipLibCheck": true
+  },
+  "include": [
+    "src/**/*",
+    "lib/db/src/**/*",
+    "lib/api-zod/src/**/*",
+    "lib/api-client-react/src/**/*",
+    "artifacts/**/src/**/*",
+    "scripts/**/src/**/*"
+  ],
+  "exclude": [
+    "node_modules",
+    "dist",
+    "lib/integrations-openai-*",
+    ".next",
+    "build"
+  ]
+}

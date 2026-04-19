@@ -1,0 +1,14 @@
+{
+  "compilerOptions": {
+    "skipLibCheck": true,
+    "composite": false,
+    "baseUrl": ".",
+    "paths": {
+      "@db/*": ["./lib/db/src/*"],
+      "@api/*": ["./lib/api-spec/src/*"],
+      "@api-client/*": ["./lib/api-client-react/src/*"]
+    }
+  },
+  "include": ["src", "lib/**/*.ts", "lib/**/*.tsx"],
+  "references": [] 
+}
